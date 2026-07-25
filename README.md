@@ -33,11 +33,11 @@ It follows two earlier repos in the same learning journey:
 
 ## Progress
 
-- [ ] 01 · Supervisor Pattern
-- [ ] 02 · Evaluation & Observability
-- [ ] 03 · Robust Structured Output
-- [ ] 04 · Advanced Retrieval
-- [ ] 05 · MCP (Model Context Protocol)
+- [x] 01 · Supervisor Pattern
+- [x] 02 · Evaluation & Observability
+- [x] 03 · Robust Structured Output
+- [x] 04 · Advanced Retrieval
+- [x] 05 · MCP (Model Context Protocol)
 
 ---
 
